@@ -8,7 +8,7 @@ AI Berkshire（`xbtlin/ai-berkshire`）汇集了基于巴菲特、芒格、段�
 - `codex-skills/*/SKILL.md` 由脚本生成，明确标注为 Codex 专属且没有同名 `skills/*.md` 的手写 Skill（如 `investment-memo-craft`）除外。
 - `codex-prompts/*.md` 是自动生成的斜杠命令兼容入口，优先使用 Skill。
 - `tools/*.py` 提供精确计算（`financial_rigor.py`）、台股取数（`twstock_data.py`）、报告审计（`report_audit.py`）和索引维护（`reports_index.py`）等共享工具。
-- `reports/` 存放投研报告，`assets/` 存放图片等静态资源。
+- `reports/` 存放默认投研报告，`reports-jp/` 存放日文投研报告，`assets/` 存放图片等静态资源。
 - `scripts/sync-codex-*.py` 同步 Codex Skill 和提示词。`scripts/install-*.{sh,bat}` 用于本地安装 Claude Code 命令、Codex Skill 和提示词。
 
 ## 投研分析核心原则（最高优先级）
@@ -36,7 +36,7 @@ AI Berkshire（`xbtlin/ai-berkshire`）汇集了基于巴菲特、芒格、段�
 
 ## 报告语言与风格
 
-- 所有报告使用**中文**
+- 默认报告使用**中文**。日文工作流使用**日文**，并将报告保存到 `reports-jp/`。
 - 风格：直接、犀利、不说废话
 - 估计值必须注明"估计"
 - 评分使用★符号（★1-5），不含半星
