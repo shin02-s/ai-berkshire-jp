@@ -1,5 +1,5 @@
 ---
-description: "AI Berkshire 日本株スキルの入口: 日本株の買付前チェックリスト。"
+description: "AI Berkshire 日本株スキルの入口: ウォーレン・バフェット流バリュー投資・購入前チェックリスト。"
 argument-hint: $ARGUMENTS
 ---
 

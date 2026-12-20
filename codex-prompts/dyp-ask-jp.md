@@ -1,5 +1,5 @@
 ---
-description: "AI Berkshire 日本株スキルの入口: 長期価値投資家の問いで考える（日本株版）。"
+description: "AI Berkshire 日本株スキルの入口: 段永平へのQ&A：彼の流儀で考える。"
 argument-hint: $ARGUMENTS
 ---
 

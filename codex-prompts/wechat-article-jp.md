@@ -1,5 +1,5 @@
 ---
-description: "AI Berkshire 日本株スキルの入口: 日本株調査記事：著者・編集者・読者の3 Agent共同制作。"
+description: "AI Berkshire 日本株スキルの入口: WeChat公式アカウント記事：執筆者・編集者・読者の3Agentによる協働。"
 argument-hint: $ARGUMENTS
 ---
 

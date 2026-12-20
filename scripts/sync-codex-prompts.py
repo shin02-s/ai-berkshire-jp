@@ -15,13 +15,6 @@ ROOT = Path(__file__).resolve().parents[1]
 CLAUDE_SKILLS = ROOT / "skills"
 CODEX_PROMPTS = ROOT / "codex-prompts"
 
-# Preserve the published legacy prompt text even though its source heading was
-# later expanded. Japanese variants always use their current source heading.
-LEGACY_TITLES = {
-    "deep-company-series": "深度公司系列：8 篇长文拆一家公司",
-}
-
-
 def split_frontmatter(text: str):
     if not text.startswith("---\n"):
         return None, text
@@ -49,8 +42,6 @@ def prompt_for(source: Path) -> str:
     source_text = source.read_text(encoding="utf-8")
     _, body = split_frontmatter(source_text)
     title = first_heading(body, name)
-    if not is_jp:
-        title = LEGACY_TITLES.get(name, title)
     description = (
         f"AI Berkshire 日本株スキルの入口: {title}。"
         if is_jp

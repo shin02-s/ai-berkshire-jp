@@ -1,5 +1,5 @@
 ---
-description: "AI Berkshire 日本株スキルの入口: 日本株の総合投資研究：4つの価値投資視点による8段階分析。"
+description: "AI Berkshire 日本株スキルの入口: 投資調査：ウォーレン・バフェット／チャーリー・マンガー／段永平／李録による統合分析フレームワーク。"
 argument-hint: $ARGUMENTS
 ---
 

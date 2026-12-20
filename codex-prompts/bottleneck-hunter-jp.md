@@ -1,5 +1,5 @@
 ---
-description: "AI Berkshire 日本株スキルの入口: サプライチェーン・ボトルネックハンター（日本株版）。"
+description: "AI Berkshire 日本株スキルの入口: サプライチェーン・ボトルネック・ハンター：AI駆動のグローバル産業チェーン・ボトルネック裁定取引。"
 argument-hint: $ARGUMENTS
 ---
 

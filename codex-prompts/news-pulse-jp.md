@@ -1,5 +1,5 @@
 ---
-description: "AI Berkshire 日本株スキルの入口: 日本株ニュース・パルス：4 Agentによる株価異動の迅速な帰属分析。"
+description: "AI Berkshire 日本株スキルの入口: 企業ニュースの脈動：株価の異常変動を迅速に要因分析するチーム。"
 argument-hint: $ARGUMENTS
 ---
 

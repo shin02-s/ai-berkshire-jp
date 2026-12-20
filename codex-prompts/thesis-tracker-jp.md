@@ -1,5 +1,5 @@
 ---
-description: "AI Berkshire 日本株スキルの入口: 日本株の投資仮説トラッカー。"
+description: "AI Berkshire 日本株スキルの入口: 投資仮説の追跡：購入後の規律システム。"
 argument-hint: $ARGUMENTS
 ---
 

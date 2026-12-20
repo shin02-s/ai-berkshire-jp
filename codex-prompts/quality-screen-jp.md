@@ -1,5 +1,5 @@
 ---
-description: "AI Berkshire 日本株スキルの入口: 日本株の去劣スクリーニング。"
+description: "AI Berkshire 日本株スキルの入口: 劣後企業の除外スクリーニング：7指標で一流ではない企業を迅速に除外。"
 argument-hint: $ARGUMENTS
 ---
 

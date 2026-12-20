@@ -1,5 +1,5 @@
 ---
-description: "AI Berkshire 日本株スキルの入口: 日本株の財務データ取得・交差検証規範。"
+description: "AI Berkshire 日本株スキルの入口: 財務データの取得とクロスチェック基準。"
 argument-hint: $ARGUMENTS
 ---
 

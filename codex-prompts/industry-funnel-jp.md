@@ -1,5 +1,5 @@
 ---
-description: "AI Berkshire 日本株スキルの入口: 日本株の業界ファネル：全母集団から最大3社へ。"
+description: "AI Berkshire 日本株スキルの入口: 業界ファネル・スクリーニング：市場全体から3社へ絞り込むバリュー投資選定プロセス。"
 argument-hint: $ARGUMENTS
 ---
 

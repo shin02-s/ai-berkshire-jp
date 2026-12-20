@@ -1,5 +1,5 @@
 ---
-description: "AI Berkshire 日本株スキルの入口: 日本企業の決算精読：一次資料による深度レビュー。"
+description: "AI Berkshire 日本株スキルの入口: 決算精読：一次資料の詳細分析。"
 argument-hint: $ARGUMENTS
 ---
 

@@ -1,5 +1,5 @@
 ---
-description: "AI Berkshire 日本株スキルの入口: 時代アルファ探索（日本株版）。"
+description: "AI Berkshire 日本株スキルの入口: 時代のアルファ・ハンター：高成長の中核資産を特定・検証・保有するフレームワーク。"
 argument-hint: $ARGUMENTS
 ---
 

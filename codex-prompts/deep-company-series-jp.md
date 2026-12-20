@@ -1,5 +1,5 @@
 ---
-description: "AI Berkshire 日本株スキルの入口: 「会社を読み解く」深掘り連載（日本株版）。"
+description: "AI Berkshire 日本株スキルの入口: XX社を理解する（企業深掘りシリーズ）：3～8本の長文で1社を分解する。"
 argument-hint: $ARGUMENTS
 ---
 

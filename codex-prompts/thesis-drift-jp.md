@@ -1,5 +1,5 @@
 ---
-description: "AI Berkshire 日本株スキルの入口: 日本株の投資仮説ドリフト検出。"
+description: "AI Berkshire 日本株スキルの入口: 投資仮説のドリフト検出：事実の変化と表現の変化を区別する。"
 argument-hint: $ARGUMENTS
 ---
 

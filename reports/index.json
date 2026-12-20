@@ -1,6 +1,6 @@
 {
-  "count": 2543,
-  "published": 2332,
+  "count": 2544,
+  "published": 2333,
   "drafts": 211,
   "reports": [
     {
@@ -2189,6 +2189,17 @@
       "series": "AI利润模型-20260924",
       "type": "底稿",
       "date": "2026-09-24",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "ボトルネック・ハンター — 光電融合（米国上場限定）",
+      "path": "reports/bottleneck-map/光電融合-us-bottleneck-20260922.md",
+      "bucket": "筛选池",
+      "group": "bottleneck-map",
+      "series": "",
+      "type": "研究",
+      "date": "2026-09-22",
       "date_source": "文件名",
       "ticker": ""
     },

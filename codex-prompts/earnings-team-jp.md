@@ -1,5 +1,5 @@
 ---
-description: "AI Berkshire 日本株スキルの入口: 日本企業の決算精読チーム：4視点並行分析と公開稿作成。"
+description: "AI Berkshire 日本株スキルの入口: 決算精読チーム：4人の達人による並列分析 + WeChat公式アカウントでの公開。"
 argument-hint: $ARGUMENTS
 ---
 

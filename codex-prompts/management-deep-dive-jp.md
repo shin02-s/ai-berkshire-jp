@@ -1,5 +1,5 @@
 ---
-description: "AI Berkshire 日本株スキルの入口: 日本企業の経営陣・資本配分の深掘り。"
+description: "AI Berkshire 日本株スキルの入口: 経営陣の詳細調査：株式を買うことは人を買うこと。"
 argument-hint: $ARGUMENTS
 ---
 

@@ -1,5 +1,5 @@
 ---
-description: "AI Berkshire 日本株スキルの入口: 日本株ポートフォリオ・レビュー。"
+description: "AI Berkshire 日本株スキルの入口: ポートフォリオ管理：「企業を調査する」から「ポートフォリオを管理する」へ。"
 argument-hint: $ARGUMENTS
 ---
 

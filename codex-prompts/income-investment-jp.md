@@ -1,5 +1,5 @@
 ---
-description: "AI Berkshire 日本株スキルの入口: 日本株インカム投資分析。"
+description: "AI Berkshire 日本株スキルの入口: インカム投資：持続型および機会型の分配分析。"
 argument-hint: $ARGUMENTS
 ---
 

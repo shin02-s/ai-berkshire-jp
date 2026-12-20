@@ -1,5 +1,5 @@
 ---
-description: "AI Berkshire 日本株スキルの入口: 日本株の業界・産業チェーン研究。"
+description: "AI Berkshire 日本株スキルの入口: 業界投資調査：産業チェーンの全体スキャン + 4人の達人による個別銘柄分析フレームワーク。"
 argument-hint: $ARGUMENTS
 ---
 
